@@ -6,7 +6,7 @@ API REST para cadastrar clientes, consultar produtos da [Fake Store API](https:/
 - **Banco de dados:** Cloudflare D1 (SQLite)
 - **Framework:** [Hono](https://hono.dev) (TypeScript)
 - **Senhas:** hash PBKDF2-SHA256 com salt aleatório (Web Crypto), nunca em texto puro
-- **API publicada:** `https://api-clientes-favoritos.SEU-USUARIO.workers.dev` *(substitua pela sua URL)*
+- **API publicada:** `https://api-clientes-favoritos.marcosviniciusoliveira2006.workers.dev` *(substitua pela sua URL)*
 
 ## Arquitetura
 
