@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "api-clientes-favoritos",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "clientes-favoritos-db",
+      "database_id": "9ce79d03-c88e-407a-bf0e-8e2145565f85"
+    }
+  ]
+}
